@@ -1,0 +1,165 @@
+
+jzfx_hit_1.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+boom/7/action-action2_00
+  rotate: false
+  xy: 2, 514
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_01
+  rotate: false
+  xy: 258, 514
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_02
+  rotate: false
+  xy: 514, 514
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_03
+  rotate: false
+  xy: 2, 258
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_04
+  rotate: false
+  xy: 258, 258
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_05
+  rotate: false
+  xy: 514, 258
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_06
+  rotate: false
+  xy: 2, 2
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_07
+  rotate: false
+  xy: 258, 2
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_08
+  rotate: false
+  xy: 514, 2
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+
+jzfx_hit_12.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+boom/11/058_00
+  rotate: false
+  xy: 2, 654
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+boom/11/058_01
+  rotate: false
+  xy: 2, 328
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+boom/11/058_02
+  rotate: false
+  xy: 423, 654
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+boom/11/058_03
+  rotate: false
+  xy: 2, 2
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+boom/11/058_04
+  rotate: false
+  xy: 423, 328
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+boom/11/058_05
+  rotate: false
+  xy: 423, 2
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+
+jzfx_hit_13.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+boom/11/058_06
+  rotate: false
+  xy: 2, 654
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+boom/11/058_07
+  rotate: false
+  xy: 2, 328
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+boom/11/058_08
+  rotate: false
+  xy: 423, 654
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+boom/11/058_09
+  rotate: false
+  xy: 2, 2
+  size: 419, 324
+  orig: 419, 324
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_09
+  rotate: false
+  xy: 423, 398
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1
+boom/7/action-action2_10
+  rotate: false
+  xy: 423, 142
+  size: 254, 254
+  orig: 254, 254
+  offset: 0, 0
+  index: -1

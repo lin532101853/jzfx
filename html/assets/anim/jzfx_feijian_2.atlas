@@ -1,0 +1,27 @@
+
+jzfx_feijian_2.png
+size: 256,256
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+SwordEffect_1_1
+  rotate: false
+  xy: 104, 2
+  size: 128, 103
+  orig: 128, 128
+  offset: 0, 10
+  index: -1
+SwordEffect_1_2
+  rotate: true
+  xy: 2, 107
+  size: 49, 252
+  orig: 64, 256
+  offset: 7, 0
+  index: -1
+jzfx_feijian_0002
+  rotate: true
+  xy: 2, 54
+  size: 51, 100
+  orig: 51, 100
+  offset: 0, 0
+  index: -1

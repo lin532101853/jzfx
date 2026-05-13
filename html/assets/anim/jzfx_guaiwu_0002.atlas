@@ -1,0 +1,41 @@
+
+jzfx_guaiwu_0002.png
+size: 195,142
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+guaiA1b_armL
+  rotate: true
+  xy: 106, 79
+  size: 61, 75
+  orig: 65, 75
+  offset: 2, 0
+  index: -1
+guaiA1b_armR
+  rotate: false
+  xy: 106, 13
+  size: 57, 64
+  orig: 58, 64
+  offset: 0, 0
+  index: -1
+guaiA1b_body
+  rotate: false
+  xy: 2, 2
+  size: 102, 138
+  orig: 102, 140
+  offset: 0, 2
+  index: -1
+guaiA1b_legL
+  rotate: false
+  xy: 165, 42
+  size: 28, 35
+  orig: 28, 36
+  offset: 0, 0
+  index: -1
+guaiA1b_legR
+  rotate: false
+  xy: 165, 9
+  size: 26, 31
+  orig: 28, 31
+  offset: 0, 0
+  index: -1

@@ -1,0 +1,1 @@
+{"1":{"id":1,"define":"SwordFlySpeed","name":"飞剑飞行速度","value":900,"value2":""},"2":{"id":2,"define":"MonsterMinSpacing","name":"怪物最小逻辑间距","value":100,"value2":""},"3":{"id":3,"define":"MonsterMoveSpeed","name":"怪物移动速度","value":100,"value2":""},"4":{"id":4,"define":"VictorySword","name":"胜利飞剑","value":5,"value2":""}}

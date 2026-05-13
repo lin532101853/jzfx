@@ -1,0 +1,491 @@
+
+jzfx_feijian_5.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1.pngC/tile_0
+  rotate: false
+  xy: 446, 192
+  size: 549, 188
+  orig: 549, 188
+  offset: 0, 0
+  index: -1
+1.pngC/tile_1
+  rotate: false
+  xy: 446, 2
+  size: 549, 188
+  orig: 549, 188
+  offset: 0, 0
+  index: -1
+DG3/tile_0
+  rotate: false
+  xy: 2, 757
+  size: 256, 128
+  orig: 256, 128
+  offset: 0, 0
+  index: -1
+DG3/tile_1
+  rotate: false
+  xy: 260, 757
+  size: 256, 128
+  orig: 256, 128
+  offset: 0, 0
+  index: -1
+DG3/tile_2
+  rotate: false
+  xy: 518, 757
+  size: 256, 128
+  orig: 256, 128
+  offset: 0, 0
+  index: -1
+DG3/tile_3
+  rotate: false
+  xy: 2, 627
+  size: 256, 128
+  orig: 256, 128
+  offset: 0, 0
+  index: -1
+DG3/tile_4
+  rotate: false
+  xy: 260, 627
+  size: 256, 128
+  orig: 256, 128
+  offset: 0, 0
+  index: -1
+DG3/tile_5
+  rotate: false
+  xy: 518, 627
+  size: 256, 128
+  orig: 256, 128
+  offset: 0, 0
+  index: -1
+DG3/tile_6
+  rotate: false
+  xy: 2, 497
+  size: 256, 128
+  orig: 256, 128
+  offset: 0, 0
+  index: -1
+DG3/tile_7
+  rotate: false
+  xy: 260, 497
+  size: 256, 128
+  orig: 256, 128
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_00
+  rotate: false
+  xy: 776, 642
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_01
+  rotate: false
+  xy: 776, 397
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_03
+  rotate: false
+  xy: 518, 382
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_04
+  rotate: false
+  xy: 2, 252
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_05
+  rotate: false
+  xy: 224, 252
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_06
+  rotate: false
+  xy: 2, 7
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_07
+  rotate: false
+  xy: 224, 7
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+
+jzfx_feijian_52.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1.pngC/tile_2
+  rotate: false
+  xy: 2, 744
+  size: 549, 189
+  orig: 549, 189
+  offset: 0, 0
+  index: -1
+1.pngC/tile_3
+  rotate: false
+  xy: 2, 553
+  size: 549, 189
+  orig: 549, 189
+  offset: 0, 0
+  index: -1
+1.pngC/tile_4
+  rotate: false
+  xy: 2, 56
+  size: 549, 189
+  orig: 549, 189
+  offset: 0, 0
+  index: -1
+1.pngC/tile_5
+  rotate: false
+  xy: 2, 362
+  size: 549, 189
+  orig: 549, 189
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_08
+  rotate: false
+  xy: 553, 2
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_09
+  rotate: false
+  xy: 775, 2
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_11
+  rotate: false
+  xy: 726, 247
+  size: 171, 342
+  orig: 171, 342
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_6
+  rotate: false
+  xy: 553, 591
+  size: 171, 342
+  orig: 171, 342
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_8
+  rotate: false
+  xy: 726, 591
+  size: 171, 342
+  orig: 171, 342
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_9
+  rotate: false
+  xy: 553, 247
+  size: 171, 342
+  orig: 171, 342
+  offset: 0, 0
+  index: -1
+
+jzfx_feijian_53.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1.pngC/tile_10
+  rotate: false
+  xy: 2, 742
+  size: 549, 189
+  orig: 549, 189
+  offset: 0, 0
+  index: -1
+1.pngC/tile_11
+  rotate: false
+  xy: 2, 551
+  size: 549, 189
+  orig: 549, 189
+  offset: 0, 0
+  index: -1
+1.pngC/tile_12
+  rotate: false
+  xy: 2, 56
+  size: 549, 189
+  orig: 549, 189
+  offset: 0, 0
+  index: -1
+1.pngC/tile_13
+  rotate: false
+  xy: 2, 360
+  size: 549, 189
+  orig: 549, 189
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_10
+  rotate: false
+  xy: 553, 2
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_11
+  rotate: false
+  xy: 775, 2
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_0
+  rotate: false
+  xy: 553, 590
+  size: 171, 341
+  orig: 171, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_2
+  rotate: false
+  xy: 726, 590
+  size: 171, 341
+  orig: 171, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_3
+  rotate: false
+  xy: 553, 247
+  size: 171, 341
+  orig: 171, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_5
+  rotate: false
+  xy: 726, 247
+  size: 171, 341
+  orig: 171, 341
+  offset: 0, 0
+  index: -1
+
+jzfx_feijian_54.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1.pngC/tile_14
+  rotate: false
+  xy: 2, 363
+  size: 549, 188
+  orig: 549, 188
+  offset: 0, 0
+  index: -1
+1.pngC/tile_6
+  rotate: false
+  xy: 2, 743
+  size: 549, 188
+  orig: 549, 188
+  offset: 0, 0
+  index: -1
+1.pngC/tile_7
+  rotate: false
+  xy: 2, 553
+  size: 549, 188
+  orig: 549, 188
+  offset: 0, 0
+  index: -1
+1.pngC/tile_9
+  rotate: false
+  xy: 2, 57
+  size: 549, 188
+  orig: 549, 188
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_12
+  rotate: false
+  xy: 553, 2
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_13
+  rotate: false
+  xy: 775, 2
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_12
+  rotate: false
+  xy: 553, 590
+  size: 171, 341
+  orig: 171, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_14
+  rotate: false
+  xy: 726, 590
+  size: 171, 341
+  orig: 171, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_15
+  rotate: false
+  xy: 553, 247
+  size: 171, 341
+  orig: 171, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_17
+  rotate: false
+  xy: 726, 247
+  size: 171, 341
+  orig: 171, 341
+  offset: 0, 0
+  index: -1
+
+jzfx_feijian_55.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1.pngC/tile_15
+  rotate: false
+  xy: 2, 547
+  size: 549, 188
+  orig: 549, 188
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_14
+  rotate: false
+  xy: 553, 492
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_15
+  rotate: false
+  xy: 775, 492
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_16
+  rotate: false
+  xy: 2, 302
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_17
+  rotate: false
+  xy: 224, 302
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_18
+  rotate: false
+  xy: 446, 247
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_19
+  rotate: false
+  xy: 668, 247
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_20
+  rotate: false
+  xy: 2, 57
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_21
+  rotate: false
+  xy: 224, 57
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_22
+  rotate: false
+  xy: 446, 2
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+PSLZ1/411 ZCYXWY eff_suitlight_23
+  rotate: false
+  xy: 668, 2
+  size: 220, 243
+  orig: 220, 243
+  offset: 0, 0
+  index: -1
+
+jzfx_feijian_56.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+XHHY.pngC/tile_1
+  rotate: false
+  xy: 346, 346
+  size: 170, 341
+  orig: 170, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_10
+  rotate: false
+  xy: 174, 345
+  size: 170, 342
+  orig: 170, 342
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_13
+  rotate: false
+  xy: 174, 2
+  size: 170, 341
+  orig: 170, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_16
+  rotate: false
+  xy: 496, 3
+  size: 170, 341
+  orig: 170, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_4
+  rotate: false
+  xy: 2, 2
+  size: 170, 341
+  orig: 170, 341
+  offset: 0, 0
+  index: -1
+XHHY.pngC/tile_7
+  rotate: false
+  xy: 2, 345
+  size: 170, 342
+  orig: 170, 342
+  offset: 0, 0
+  index: -1
+jzfx_feijian_0005
+  rotate: false
+  xy: 346, 2
+  size: 148, 342
+  orig: 148, 342
+  offset: 0, 0
+  index: -1

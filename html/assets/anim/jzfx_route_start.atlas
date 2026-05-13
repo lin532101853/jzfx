@@ -1,0 +1,188 @@
+
+jzfx_route_start.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+csm_q/eff_sueburst-in_02
+  rotate: false
+  xy: 2, 641
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_03
+  rotate: false
+  xy: 2, 428
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_04
+  rotate: false
+  xy: 144, 641
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_05
+  rotate: false
+  xy: 2, 215
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_06
+  rotate: false
+  xy: 144, 428
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_07
+  rotate: false
+  xy: 286, 641
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_08
+  rotate: false
+  xy: 2, 2
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_09
+  rotate: false
+  xy: 144, 215
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_10
+  rotate: false
+  xy: 286, 428
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_11
+  rotate: false
+  xy: 428, 641
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_12
+  rotate: false
+  xy: 144, 2
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_13
+  rotate: false
+  xy: 286, 215
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_14
+  rotate: false
+  xy: 428, 428
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_15
+  rotate: false
+  xy: 570, 641
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_16
+  rotate: false
+  xy: 286, 2
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_17
+  rotate: false
+  xy: 428, 215
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_18
+  rotate: false
+  xy: 570, 428
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_19
+  rotate: false
+  xy: 712, 641
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_20
+  rotate: false
+  xy: 428, 2
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_21
+  rotate: false
+  xy: 570, 215
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_22
+  rotate: false
+  xy: 712, 428
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_23
+  rotate: false
+  xy: 854, 641
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_24
+  rotate: false
+  xy: 570, 2
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_25
+  rotate: false
+  xy: 712, 215
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_26
+  rotate: false
+  xy: 854, 428
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1
+csm_q/eff_sueburst-in_27
+  rotate: false
+  xy: 712, 2
+  size: 140, 211
+  orig: 140, 211
+  offset: 0, 0
+  index: -1

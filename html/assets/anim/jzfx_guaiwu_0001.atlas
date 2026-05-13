@@ -1,0 +1,27 @@
+
+jzfx_guaiwu_0001.png
+size: 133,98
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+1/guaiA1a_head
+  rotate: true
+  xy: 2, 2
+  size: 94, 100
+  orig: 94, 102
+  offset: 0, 2
+  index: -1
+1/guaiA1a_legL
+  rotate: false
+  xy: 104, 60
+  size: 27, 36
+  orig: 27, 36
+  offset: 0, 0
+  index: -1
+1/guaiA1a_legR
+  rotate: false
+  xy: 104, 22
+  size: 27, 36
+  orig: 27, 37
+  offset: 0, 1
+  index: -1

@@ -1,0 +1,195 @@
+
+jzfx_hit_5.png
+size: 1024,1024
+format: RGBA8888
+filter: Linear,Linear
+repeat: none
+B_2/396 ZCYXWY eff_stungunburst_00
+  rotate: false
+  xy: 693, 354
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+B_2/396 ZCYXWY eff_stungunburst_01
+  rotate: false
+  xy: 2, 182
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+B_2/396 ZCYXWY eff_stungunburst_02
+  rotate: false
+  xy: 199, 182
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+B_2/396 ZCYXWY eff_stungunburst_03
+  rotate: false
+  xy: 396, 181
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+B_2/396 ZCYXWY eff_stungunburst_04
+  rotate: false
+  xy: 593, 178
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+B_2/396 ZCYXWY eff_stungunburst_05
+  rotate: false
+  xy: 790, 178
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+B_2/396 ZCYXWY eff_stungunburst_06
+  rotate: false
+  xy: 2, 6
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+B_2/396 ZCYXWY eff_stungunburst_07
+  rotate: false
+  xy: 199, 6
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+B_2/396 ZCYXWY eff_stungunburst_08
+  rotate: false
+  xy: 396, 5
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+B_2/396 ZCYXWY eff_stungunburst_09
+  rotate: false
+  xy: 593, 2
+  size: 195, 174
+  orig: 195, 174
+  offset: 0, 0
+  index: -1
+Gb_1/tile_0
+  rotate: false
+  xy: 2, 703
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Gb_1/tile_1
+  rotate: false
+  xy: 132, 703
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Gb_1/tile_2
+  rotate: false
+  xy: 262, 703
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Gb_1/tile_3
+  rotate: false
+  xy: 392, 703
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Gb_1/tile_4
+  rotate: false
+  xy: 522, 703
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Gb_1/tile_5
+  rotate: false
+  xy: 652, 703
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Gb_1/tile_6
+  rotate: false
+  xy: 782, 703
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+Gb_1/tile_7
+  rotate: false
+  xy: 2, 573
+  size: 128, 128
+  orig: 128, 128
+  offset: 0, 0
+  index: -1
+shandian/tile_0
+  rotate: false
+  xy: 650, 530
+  size: 171, 171
+  orig: 171, 171
+  offset: 0, 0
+  index: -1
+shandian/tile_1
+  rotate: false
+  xy: 823, 530
+  size: 170, 171
+  orig: 170, 171
+  offset: 0, 0
+  index: -1
+shandian/tile_2
+  rotate: false
+  xy: 2, 358
+  size: 171, 171
+  orig: 171, 171
+  offset: 0, 0
+  index: -1
+shandian/tile_3
+  rotate: false
+  xy: 132, 531
+  size: 171, 170
+  orig: 171, 170
+  offset: 0, 0
+  index: -1
+shandian/tile_4
+  rotate: false
+  xy: 305, 531
+  size: 170, 170
+  orig: 170, 170
+  offset: 0, 0
+  index: -1
+shandian/tile_5
+  rotate: false
+  xy: 477, 531
+  size: 171, 170
+  orig: 171, 170
+  offset: 0, 0
+  index: -1
+shandian/tile_6
+  rotate: false
+  xy: 175, 358
+  size: 171, 171
+  orig: 171, 171
+  offset: 0, 0
+  index: -1
+shandian/tile_7
+  rotate: false
+  xy: 348, 358
+  size: 170, 171
+  orig: 170, 171
+  offset: 0, 0
+  index: -1
+shandian/tile_8
+  rotate: false
+  xy: 520, 357
+  size: 171, 171
+  orig: 171, 171
+  offset: 0, 0
+  index: -1
